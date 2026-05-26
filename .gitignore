@@ -1,0 +1,21 @@
+# Build output
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# VS Code
+.vscode/
+
+# Local Azure Functions settings (contains secrets)
+local.settings.json
+
+# Logs
+*.log
+
+# NuGet
+*.nupkg
